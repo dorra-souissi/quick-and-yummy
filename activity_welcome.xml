@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream_background"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Decorative Card Container -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="@color/card_background"
+        app:strokeColor="@color/pastel_pink"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="32dp">
+
+            <!-- App Logo -->
+            <ImageView
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:src="@drawable/logo"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/app_name" />
+
+            <!-- Welcome Title -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/welcome_title"
+                android:textAlignment="center"
+                android:textColor="@color/warm_brown"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp" />
+
+            <!-- Subtitle -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/welcome_subtitle"
+                android:textAlignment="center"
+                android:textColor="@color/text_secondary"
+                android:textSize="15sp"
+                android:layout_marginTop="12dp"
+                android:lineSpacingExtra="4dp" />
+
+            <!-- Next Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/nextButton"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_gravity="center_horizontal"
+                android:maxWidth="320dp"
+                android:layout_marginTop="32dp"
+                android:text="@string/btn_next"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/warm_brown"
+                app:backgroundTint="@color/pastel_pink"
+                app:cornerRadius="27dp"
+                app:elevation="2dp" />
+
+            <!-- Create Recipe Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/createRecipeButton"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_gravity="center_horizontal"
+                android:maxWidth="320dp"
+                android:layout_marginTop="12dp"
+                android:text="@string/btn_create_recipes"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/warm_brown"
+                app:backgroundTint="@color/soft_beige"
+                app:cornerRadius="27dp" />
+
+            <!-- View My Recipes Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/viewMyRecipesButton"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:layout_gravity="center_horizontal"
+                android:maxWidth="320dp"
+                android:layout_marginTop="12dp"
+                android:text="@string/btn_my_recipes"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/warm_brown"
+                app:backgroundTint="@color/chip_background"
+                app:cornerRadius="27dp" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>

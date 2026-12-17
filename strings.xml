@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Quick &amp; Yummy</string>
+    <string name="welcome_title">Bienvenue chez Quick &amp; Yummy !</string>
+    <string name="welcome_subtitle">Découvrez des recettes délicieuses, simples et rapides à préparer.</string>
+    <string name="btn_next">Suivant</string>
+    <string name="btn_create_recipes">Créer mes recettes</string>
+    <string name="btn_my_recipes">Mes recettes</string>
+    <string name="recipe_image_description">Image de la recette</string>
+    <string name="picker_photo_text">Appuyer pour choisir une photo</string>
+    <string name="hint_recipe_name">Nom de la recette</string>
+    <string name="hint_recipe_description">Courte description</string>
+    <string name="hint_prep_time">Temps prép (ex: 10 min)</string>
+    <string name="hint_cook_time">Temps cuisson (ex: 15 min)</string>
+    <string name="hint_servings">Nombre de portions (ex: 4)</string>
+    <string name="hint_ingredients">Ingrédients (un par ligne)</string>
+    <string name="hint_steps">Étapes de préparation (une par ligne)</string>
+    <string name="btn_save_recipe">Enregistrer la recette</string>
+    <string name="title_create_recipe">Créer une recette</string>
+</resources>

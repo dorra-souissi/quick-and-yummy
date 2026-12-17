@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.QuickYummy" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pastel_pink</item>
+        <item name="colorPrimaryVariant">@color/pastel_pink_dark</item>
+        <item name="colorSecondary">@color/soft_beige</item>
+        <item name="android:windowBackground">@color/cream_background</item>
+        <item name="colorOnPrimary">@color/warm_brown</item>
+        <item name="colorSurface">@color/card_background</item>
+        <item name="android:textColorPrimary">@color/warm_brown</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+    </style>
+
+    <style name="Theme.QuickYummy" parent="Base.Theme.QuickYummy" />
+</resources>
